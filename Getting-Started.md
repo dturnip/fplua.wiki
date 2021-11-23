@@ -1,11 +1,11 @@
 + Getting Started
-  * [Prerequisites]()
-  * [Installation]()
-    - [macOS/Linux]()
-  * [Using the Library]()
-    - [Individual Import]()
-    - [Global Import]()
-  * [Examples]()
+  * [Prerequisites](https://github.com/dturnip/fplua/wiki/Getting-Started#prerequisites)
+  * [Installation](https://github.com/dturnip/fplua/wiki/Getting-Started#installation)
+    - [macOS/Linux](https://github.com/dturnip/fplua/wiki/Getting-Started#macoslinux)
+  * [Using the Library](https://github.com/dturnip/fplua/wiki/Getting-Started#using-the-library)
+    - [Individual Import](https://github.com/dturnip/fplua/wiki/Getting-Started#individual-import)
+    - [Global Import](https://github.com/dturnip/fplua/wiki/Getting-Started#global-import)
+  * [Examples](https://github.com/dturnip/fplua/wiki/Getting-Started#examples)
 
 ## Prerequisites
 
