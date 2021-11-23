@@ -1,10 +1,21 @@
++ Getting Started
+  * [Prerequisites]()
+  * [Installation]()
+    - [macOS/Linux]()
+  * [Using the Library]()
+    - [Individual Import]()
+    - [Global Import]()
+  * [Examples]()
+
 ## Prerequisites
 
 You will need to have Lua installed. Lua 5.4 is recommended.
 
 **NOTE:** fplua is created and tested with Lua 5.4. Compatibility with prior versions of Lua hasn't been tested, but it should work. Also, if you wish to get Intellisense from your text editor/language server, you can clone this library into your project directory instead.
 
-## Installing on macOS/Linux
+## Installation
+
+### macOS/Linux
 
 1. Create a new directory that is recognized by `package.path`
 ```sh
@@ -17,13 +28,28 @@ git clone https://github.com/dturnip/fplua.git /usr/local/share/lua/5.4/fplua
 
 ## Using the Library
 
+### Individual Import
 * Structures are located in `fplua.structs`
+```lua
+local Iterator = require("fplua.structs.iterator")
+```
 * Generators are located in `fplua.gens`
+```lua
+local range = require("fplua.gens.range")
+```
 * More features TBA
+
+### Global Import
+fplua provides a nifty shorthand to import everything to the global scope. If `override` is set to `true`, the global scope will be overridden. Otherwise, if there is a clashing key in the global scope, fplua will terminate the program and error what is clashing.
+```lua
+require("fplua")({ override = true })
+```
+
+## Examples
 
 Filtering out evens from an array of integers
 ```lua
-local Iterator = require("fplua.structs.iterator")
+require("fplua")({ override = true })
 
 local xs = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 }
 local evens = Iterator.from(xs)
@@ -33,8 +59,6 @@ local evens = Iterator.from(xs)
 
 Taking the mean of scores
 ```lua
-local Iterator = require("fplua.structs.iterator")
-
 local scores = {
   { name = "A", score = 75 },
   { name = "B", score = 92 },
@@ -50,8 +74,6 @@ assert(mean == 86.75)
 
 Calculating the sum of all odds from 1 -> 1000
 ```lua
-local raw_range = require("fplua.gens.range").raw_range
-
 local sum_of_odds_to_thousand = raw_range(1, 1000, 2)
   :foldl(function(acc, x) return acc + x end, 0)
 
