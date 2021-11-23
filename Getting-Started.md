@@ -14,3 +14,6 @@ mkdir /usr/local/share/lua/5.4/fplua
 ```sh
 git clone https://github.com/dturnip/fplua.git /usr/local/share/lua/5.4/fplua
 ```
+
+## Using the Library
+
