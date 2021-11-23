@@ -17,10 +17,9 @@ git clone https://github.com/dturnip/fplua.git /usr/local/share/lua/5.4/fplua
 
 ## Using the Library
 
-* Generators are located in `fplua.gens`
 * Structures are located in `fplua.structs`
-* Utilities are located in `fplua.utils`
-* Gonna be more features added soon
+* Generators are located in `fplua.gens`
+* More features TBA
 
 Filtering out evens from an array of integers
 ```lua
