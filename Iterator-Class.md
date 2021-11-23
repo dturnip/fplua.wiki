@@ -7,12 +7,12 @@
     - [Iterator:dbg()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratordbg)
     - [Iterator:iter()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratoriter)
     - [Iterator:collect()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorcollect)
-    - [Iterator:foreach()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorforeach)
-    - [Iterator:map()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratormap)
-    - [Iterator:filter()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorfilter)
-    - [Iterator:any()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorany)
-    - [Iterator:every()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorevery)
-    - [Iterator:foldl()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorfoldl)
+    - [Iterator:foreach()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorforeachfn)
+    - [Iterator:map()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratormapfn)
+    - [Iterator:filter()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorfilterfn)
+    - [Iterator:any()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratoranyfn)
+    - [Iterator:every()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratoreveryfn)
+    - [Iterator:foldl()](https://github.com/dturnip/fplua/wiki/Iterator-Class#iteratorfoldlfn-init)
 
 <hr />
 
