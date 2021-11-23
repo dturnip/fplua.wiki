@@ -4,6 +4,6 @@ Welcome to the fplua wiki!
   * [Installation](https://github.com/dturnip/fplua/wiki/Getting-Started#installation)
   * [Using the Library](https://github.com/dturnip/fplua/wiki/Getting-Started#using-the-library)
 + API Reference
-  * Iterator Class
+  * [Iterator Class](https://github.com/dturnip/fplua/wiki/Iterator-Class)
   * Generators
     - Range
