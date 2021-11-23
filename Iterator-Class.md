@@ -25,26 +25,26 @@ local Iterator = require("fplua.structs.iterator")
 
 ## Static Methods
 
-### Iterator.from(t)
+#### `Iterator.from(t)`
 
-### Iterator.zip(...)
+#### `Iterator.zip(...)`
 
 ## Instance Methods
 
-### Iterator:dbg()
+#### `Iterator:dbg()`
 
-### Iterator:iter()
+#### `Iterator:iter()`
 
-### Iterator:collect()
+#### `Iterator:collect()`
 
-### Iterator:foreach(fn)
+#### `Iterator:foreach(fn)`
 
-### Iterator:map(fn)
+#### `Iterator:map(fn)`
 
-### Iterator:filter(fn)
+#### `Iterator:filter(fn)`
 
-### Iterator:any(fn)
+#### `Iterator:any(fn)`
 
-### Iterator:every(fn)
+#### `Iterator:every(fn)`
 
-### Iterator:foldl(fn, init)
+#### `Iterator:foldl(fn, init)`
