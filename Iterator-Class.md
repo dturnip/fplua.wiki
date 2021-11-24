@@ -47,6 +47,12 @@ local hashm_iter = Iterator.from({ a = 1, b = 2, c = 3 })
 
 #### `Iterator.zip(...)`
 
+Instantiates a new `Iterator` where every *n-th* value contains each *n-th* value from all arguments. The length of the returned `Iterator` is truncated to the shortest collection passed as a parameter.
+
+| Param | Type | Desc |
+|---|---|---|
+| `...args` | `Iterator\|table` | a |
+
 ## Instance Methods
 
 #### `Iterator:dbg()`
