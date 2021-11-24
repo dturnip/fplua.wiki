@@ -35,7 +35,7 @@ Instantiates a new `Iterator` from an indexable built in data structure.
 
 | Return | Type | Desc |
 |---|---|---|
-| 1. | `Iterator` | Instantiated `Iterator` |
+| 1. | `Iterator` | Instantiated `Iterator` from param `t` |
 
 **Examples:**
 
