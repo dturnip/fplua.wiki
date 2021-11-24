@@ -28,7 +28,22 @@ local Iterator = require("fplua.structs.iterator")
 #### `Iterator.from(t)`
 
 Instantiates a new `Iterator` from an indexable built in data structure.
-- **t** : 
+
+| Param | Type | Desc |
+|---|---|---|
+| `t` | `string\|table` | Data structure to initialize an `Iterator` from
+
+| Return | Type | Desc |
+|---|---|---|
+| 1. | `Iterator` | Instantiated `Iterator` |
+
+**Examples:**
+
+```lua
+local chars_iter = Iterator.from({ "fplua "})
+local array_iter = Iterator.from({ 1, 2, 3 })
+local hashm_iter = Iterator.from({ a = 1, b = 2, c = 3 })
+```
 
 #### `Iterator.zip(...)`
 
