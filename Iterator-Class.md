@@ -27,6 +27,9 @@ local Iterator = require("fplua.structs.iterator")
 
 #### `Iterator.from(t)`
 
+Instantiates a new `Iterator` from an indexable built in data structure.
+- **t** : 
+
 #### `Iterator.zip(...)`
 
 ## Instance Methods
