@@ -47,11 +47,20 @@ local hashm_iter = Iterator.from({ a = 1, b = 2, c = 3 })
 
 #### `Iterator.zip(...)`
 
-Instantiates a new `Iterator` where every *n-th* value contains each *n-th* value from all arguments. The length of the returned `Iterator` is truncated to the shortest collection passed as a parameter.
+Instantiates a new `Iterator` where every *n-th* value contains each *n-th* value from all arguments. The length of the returned `Iterator` is truncated to the shortest collection passed as a parameter. Vararg `...` must have a "type" of String `Iterator`, Array `Iterator`, Array `table` or `string`.
 
 | Param | Type | Desc |
 |---|---|---|
-| `...args` | `Iterator\|table` | a |
+| `...` | `Iterator\|table` | Varargs of collections to be zipped |
+
+| Return | Type | Desc |
+|---|---|---|
+| 1. | `Iterator` | `Iterator` containing zipped values |
+
+**Examples:**
+```lua
+--
+```
 
 ## Instance Methods
 
