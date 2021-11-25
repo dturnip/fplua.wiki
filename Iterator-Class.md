@@ -58,6 +58,7 @@ Instantiates a new `Iterator` where every *n-th* value contains each *n-th* valu
 | 1. | `Iterator` | `Iterator` containing zipped values |
 
 **Examples:**
+
 ```lua
 local colours = { "red", "green", "blue" }
 local hexs = { "FF0000", "00FF00", "0000FF" }
@@ -70,7 +71,23 @@ local groups = Iterator.zip(colours, hexs)
 
 #### `Iterator:dbg()`
 
+Pretty prints an `Iterator` instance to the console.
+
 #### `Iterator:iter()`
+
+Returns a generic for-in iterator from an `Iterator` instance. This method is not suggested to be used directly, but can be if necessary.
+
+| Return | Type | Desc |
+|---|---|---|
+| 1. | `fun(t: any, k: any): any, any` | An iterator function |
+| 2. | `string\|table` | The original structure of the `Iterator` |
+| 3. | `number\|nil` | Iterator state |
+
+**Examples:**
+
+```lua
+--
+```
 
 #### `Iterator:collect()`
 
