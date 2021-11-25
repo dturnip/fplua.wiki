@@ -75,7 +75,7 @@ Pretty prints an `Iterator` instance to the console.
 
 #### `Iterator:iter()`
 
-Returns a generic for-in iterator from an `Iterator` instance. This method is not suggested to be used directly, but can be if necessary.
+Returns a generic for-in iterator from an `Iterator` instance. This method is not suggested to be used directly because it does not enforce a declarative style. There are declarative methods such as `Iterator#foreach`, `Iterator#foldl`, `Iterator#filter` etc that use this method under the hood.
 
 | Return | Type | Desc |
 |---|---|---|
@@ -86,7 +86,14 @@ Returns a generic for-in iterator from an `Iterator` instance. This method is no
 **Examples:**
 
 ```lua
---
+local xs = Iterator.from({ 1, 2, 3 })
+local sum = 0
+
+for x in xs:iter() do
+  sum = sum + x
+end
+
+print(sum) --> 6
 ```
 
 #### `Iterator:collect()`
