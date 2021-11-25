@@ -59,7 +59,11 @@ Instantiates a new `Iterator` where every *n-th* value contains each *n-th* valu
 
 **Examples:**
 ```lua
---
+local colours = { "red", "green", "blue" }
+local hexs = { "FF0000", "00FF00", "0000FF" }
+
+local groups = Iterator.zip(colours, hexs)
+--> Iterator { { "red", "FF0000" }, { "green", "00FF00" }, { "blue", "0000FF" } }
 ```
 
 ## Instance Methods
