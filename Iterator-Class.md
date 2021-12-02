@@ -98,6 +98,24 @@ print(sum) --> 6
 
 #### `Iterator:collect()`
 
+Returns the original data structure of an `Iterator`. This can also be accessed through `self.obj` on an `Iterator`.
+
+| Return | Type | Desc |
+|---|---|---|
+| 1. | `string\|table` | The original structure of the `Iterator`
+
+**Examples:**
+
+```lua
+local words = { "hello", "fplua" }
+
+local first_chars = Iterator.from(words)
+  :map(function(s)
+    return s:sub(1, 1)
+  end)
+  :collect() --> { 'h', 'f' }
+```
+
 #### `Iterator:foreach(fn)`
 
 #### `Iterator:map(fn)`
